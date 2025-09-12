@@ -1,12 +1,10 @@
 #include <string.h>
 #include <stdio.h>
-
-struct Compte {
-    char name[20];
-    char lastname[20];
-    int age;
+struct Compte
+{
+    char nom[20];
+    float sold;
 };
-
 
 float modifierMontant(float s){
         float resulta = 0;
